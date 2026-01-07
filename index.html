@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>AVL Tree Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="light">
+
+<header>
+  <h1>🌳 AVL Tree Visualizer</h1>
+  <button class="toggle-btn" onclick="toggleTheme()">🌙 Toggle Theme</button>
+</header>
+
+<div class="controls">
+  <input type="number" id="value" placeholder="Enter number" />
+
+  <button onclick="insertNode()">Insert</button>
+  <button onclick="deleteNode()">Delete</button>
+</div>
+
+<div id="traversals">
+  <p><b>Inorder:</b> <span id="inorder"></span></p>
+  <p><b>Preorder:</b> <span id="preorder"></span></p>
+  <p><b>Postorder:</b> <span id="postorder"></span></p>
+  <p><b>Levelorder:</b> <span id="levelorder"></span></p>
+</div>
+
+<div id="tree-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
